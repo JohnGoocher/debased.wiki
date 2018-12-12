@@ -13,3 +13,6 @@ The transaction types used on the debased system:
 * Edit{TableID, Cells, NewDataByCell, FromAcctID}  
 * Delete{TableID, Cells, FromAcctID}  
 * ChangePermissions{TableID, PermissionByTable, PermissionByAcct, FromAcctID}  
+* BlockGenerationBid{BidPrice, Stake, BlockNumber, EstGenTime, FromAcctID}
+* GeneratedBlock{BlockHeight, CreatedBlock, UpdatedMD}
+* Bet{Stake, Position, Confidence, Round, BlockHash, FromAcctID}
