@@ -9,7 +9,7 @@ a decentralized database infrastructure, that removes the need for trust.
 * [Transactions](https://github.com/JohnGoocher/debased/wiki/Transactions)
 * [Elliptic Curve Signatures](https://github.com/JohnGoocher/debased/wiki/Elliptic-Curve-Signatures)
 ### Special Sauce
-* Collateral
+* [Collateral](https://github.com/JohnGoocher/debased/wiki/Collateral)
 * Confidence
 * Which Hunt
 * Double Spending
