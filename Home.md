@@ -2,7 +2,7 @@
 a decentralized database infrastructure, that removes the need for trust.
 ***
 ### Foundation
-* Transactions
+* [Transactions](https://github.com/JohnGoocher/debased/wiki/Transactions
 * Decentralized
 * Mutual Distrust
 * Blockchain
