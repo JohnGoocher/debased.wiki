@@ -1,0 +1,5 @@
+The system comes to consensus using the computationally cheap proof of stake system instead of the extremely intensive proof of work algorithm. This minimizes energy usage and computational complexity without sacrificing security. This comes at the cost of higher network traffic but this trade off is definitively worthwhile.  
+
+Proof of stake works by having every potential update to the blockchain sent to the other nodes on the network. The system then begins a vote, in which each node can place a bet with their position (pass/fail) and their confidence (how many coins they are willing to risk). This allows the system to come to consensus without requiring pure hashing power à la bitcoin and ethereum.
+
+In addition debased uses a special system for work. Most theorized proof of stake systems choose a random node to generate the next bock, debased instead uses a bid system. The bid system guarantees debased is getting candidate blocks for as cheap as possible.
