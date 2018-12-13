@@ -5,4 +5,5 @@ Without the ability to trust others, how does a system remain functional?
 **Transparency**  
 
 There is no need for trust when there is absolute transparency. Transparency allows every entity to verify the honesty of every other entity.  
-By dividing up the process of verifying honesty and through the law of large numbers, you can fully engage in a system without requiring absurd amounts of redundant work with the only caveat being: no one entity controls over 50% of the voting power.
+By dividing up the process of verifying honesty and through the law of large numbers, you can fully engage in a system without requiring absurd amounts of redundant work with the only caveat being: no one entity controls over 50% of the voting power.  
+How does debased implement this system? A custom solution discussed in the proof of stake section.
