@@ -1,0 +1,5 @@
+Every transaction/communication in the debased system includes not only the maximum allowed cost, but also an amount of collateral.  
+
+The collateral is taken from the account if the transaction it signs fails to follow debased conventions. This is also used when adding a node to the network. The node uses an existing account with a balance as a backer. In order to send a message the node must sign the transmission, if the message has incorrect contents the node that signs it loses some or all of its collateral depending on the infraction.  
+
+This solves the [nothing at stake](https://ethereum.stackexchange.com/questions/2402/what-exactly-is-the-nothing-at-stake-problem) problem and simultaneously prevents ddos and other attacks. If a ddos attack is going to be launched, the signatures must be wrong in which case the false transaction can quickly be thrown out and a witch hunt could be launched, or the signatures are correct which would require an astronomically large war chest. In either case, debased is able to punish nodes and users attempting to disrupt the system.
