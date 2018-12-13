@@ -1,4 +1,4 @@
-# debased
+# debased architecture
 a decentralized database infrastructure, that removes the need for trust.
 ***
 ### Foundation
