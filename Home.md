@@ -13,4 +13,6 @@ a decentralized database infrastructure, that removes the need for trust.
 * Confidence
 * Which Hunt
 * Double Spending
+### Problems
+* [Current Limitations](https://github.com/JohnGoocher/debased/wiki/Current-Limitations)
 ***
