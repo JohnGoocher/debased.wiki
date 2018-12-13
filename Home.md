@@ -2,11 +2,11 @@
 a decentralized database infrastructure, that removes the need for trust.
 ***
 ### Foundation
-* [Transactions](https://github.com/JohnGoocher/debased/wiki/Transactions)
-* [Decentralized](https://github.com/JohnGoocher/debased/wiki/Decentralized)
 * [Mutual Distrust](https://github.com/JohnGoocher/debased/wiki/Mutual-Distrust)
-* [Blockchain](https://github.com/JohnGoocher/debased/wiki/Blockchain)
+* [Decentralized](https://github.com/JohnGoocher/debased/wiki/Decentralized)
 * [Proof of Stake](https://github.com/JohnGoocher/debased/wiki/Proof-of-Stake)
+* [Blockchain](https://github.com/JohnGoocher/debased/wiki/Blockchain)
+* [Transactions](https://github.com/JohnGoocher/debased/wiki/Transactions)
 * [Elliptic Curve Signatures](https://github.com/JohnGoocher/debased/wiki/Elliptic-Curve-Signatures)
 ### Special Sauce
 * Collateral
