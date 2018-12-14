@@ -1,0 +1,3 @@
+This system comes into play when a node send incorrect or unsigned messages. If a node continual sends unsigned messages, the receiving nodes lower their confidence in the sending node. This behavior is also used when a node originates a flagrantly wrong signed message.  
+
+If confidence in a sending node drops too low, the receiving node can contact other nodes in the system. Originally it sends out only a few dozen communications to other nodes. Those nodes then return their confidence of the node in question. It the receiving node gets results providing it with 95% confidence a node has been engaging in poor behavior with over half the network, the receiving node can notify the network and hold a vote to reprimand the node in question.
