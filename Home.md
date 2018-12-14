@@ -10,7 +10,6 @@ a decentralized database infrastructure, that removes the need for trust.
 * [Elliptic Curve Signatures](https://github.com/JohnGoocher/debased/wiki/Elliptic-Curve-Signatures)
 ### Special Sauce
 * [Collateral](https://github.com/JohnGoocher/debased/wiki/Collateral)
-* Which Hunt
 * Confidence
 * Double Spending
 ### Problems
