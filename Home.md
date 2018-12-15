@@ -11,7 +11,7 @@ a decentralized database infrastructure, that removes the need for trust.
 ### Special Sauce
 * [Collateral](https://github.com/JohnGoocher/debased/wiki/Collateral)
 * [Confidence](https://github.com/JohnGoocher/debased/wiki/Confidence)
-* Double Spending
+* [Double Spending](https://github.com/JohnGoocher/debased/wiki/Double-Spending)
 ### Problems
 * [Current Limitations](https://github.com/JohnGoocher/debased/wiki/Current-Limitations)
 ***
