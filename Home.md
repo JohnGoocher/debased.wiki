@@ -21,13 +21,25 @@ Currently, there are two widely trusted methods to accomplish consensus
 * **Proof of Work**  
 A proof of work is a piece of data which is difficult (costly, time-consuming) to produce but easy for others to verify and which satisfies certain requirements. Producing a proof of work can be a random process with low probability so that a lot of trial and error is required on average before a valid proof of work is generated<sup>[1](https://en.bitcoin.it/wiki/Proof_of_work "Bitcoin wiki")</sup>.
 * **Proof of Stake**  
-An agent is chosen to publish a piece of data. There are a variety of implementations for the agent choosing process. The published data must then be verified by the system as whole through a voting process. A more in-depth explanation is available for [proof of stake](https://github.com/JohnGoocher/debased/wiki/Proof-of-Stake)
-## Homeostasis
+An agent is chosen to publish a piece of data. There are a variety of implementations for the agent choosing process. The published data must then be verified by the system as whole through a voting process. A more in-depth explanation is available for [proof of stake](https://github.com/JohnGoocher/debased/wiki/Proof-of-Stake).
+## Homeostasis  
+> The tendency toward a relatively stable equilibrium between interdependent elements  
 
-
-# debased architecture
-a decentralized database infrastructure, that removes the need for trust.
+In order to enable homeostasis, agents engaging in good behavior need to be rewarded and agents engaging in bad behavior need to be punished.  
+* **Promoting Good Behavior**  
+Pay agents for their contributions to the system.
+* **Deterring Bad Behavior**  
+Make it costly.  
+Currently, the most widely used deterrent for bad behavior hinges upon making believable (hard/costly to identify) bad behavior computationally difficult to produce.  
+I argue that this implementation can fail based on the composition of external systems. For instance, distributed denial of service attack prevention relies upon this deterrent method. Yet, DDoS attacks still occur because the sheer value of hamstringing a system can be astronomically high in both corporate and tradition warfare. My proposed solution to this is the [collateral](https://github.com/JohnGoocher/debased/wiki/Collateral) system.
+* **Updates**  
+The final component of homeostasis is adaptability.  
+**Small updates** can be rolled out in "soft-forks" which are updated versions that are still compatible with the older version, but what happens when a fundamental component of the system need to be revised?  
+**Large updates** can be implemented by creating a new version that operates separately from the old system or by holding a vote. If the vote passes, the entire system protocol is updated and if an agent attempts to uses the previous system rules they are considered "bad actors" and reprimanded.
 ***
+## The debased system architecture
+a decentralized database infrastructure, that removes the need for trust.
+  
 ### Foundation
 * [Mutual Distrust](https://github.com/JohnGoocher/debased/wiki/Mutual-Distrust)
 * [Decentralized](https://github.com/JohnGoocher/debased/wiki/Decentralized)
