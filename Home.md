@@ -1,15 +1,19 @@
-# How to design and build a mutual distrust computing system.  
-## Remove a central authority
+# How to design and build a [**mutual distrust**](https://github.com/JohnGoocher/debased/wiki/Mutual-Distrust) computing system.  
+## Remove the Central Authority
 >A central authority requires trust and creates a single point of failure.  
 
-Some normally trivial functions become extremely complicated without a central authority.  
+Some normally trivial functions become extremely complicated in a [**decentralized**](https://github.com/JohnGoocher/debased/wiki/Decentralized) system.  
 * **Account Creation**  
 In a **traditional system**, a new user can attempt to create a login by sending the system a username and password. The reasons this process cannot exist in a mutual distrust system are twofold, the system can deny account creation and the system can leak your validating information to other sources.  
-In a **mutual distrust system**, account creation is solved by using [**Elliptic Curve Signatures**](https://github.com/JohnGoocher/debased/wiki/Elliptic-Curve-Signatures). At a high level, this allows individuals to create valid accounts locally and prove to the others that they are the owners of their account without having to provide their password to others.
+In a **mutual distrust system**, account creation is solved by using [**elliptic curve signatures**](https://github.com/JohnGoocher/debased/wiki/Elliptic-Curve-Signatures). At a high level, this allows individuals to create valid accounts locally and prove to the others that they are the owners of their account without having to provide their password to others.
 * **Time-Stamping**  
 In a **traditional system**, the system time is dictated by the system clock of the host server. This process is already notoriously difficult in a distributed system.  
 In a **mutual distrust system**, there are two possible solutions: have the system agree on a current time (used by ethereum and bitcoin) or remove the need for timestamps (used by debased).
-## Institute majority rule  
+* **Updating the System State**  
+In a **traditional system**, the host/owner can change any information and rules in the system by directly modifying the system.
+In a **mutual distrust system**, every change must be agreed upon by the users. This is discussed in the next section "Institute Majority Rule".
+## Institute Majority Rule  
+
 ## Homeostasis
 
 
