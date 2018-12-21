@@ -31,7 +31,7 @@ Pay agents for their contributions to the system.
 * **Deterring Bad Behavior**  
 Make it costly.  
 Currently, the most widely used deterrent for bad behavior hinges upon making believable (hard/costly to identify) bad behavior computationally difficult to produce.  
-I argue that this implementation can fail based on the composition of external systems. For instance, distributed denial of service attack prevention relies upon this deterrent method. Yet, DDoS attacks still occur because the sheer value of hamstringing a system can be astronomically high in both corporate and tradition warfare. My proposed solution to this is the [collateral](https://github.com/JohnGoocher/debased/wiki/Collateral) system.
+I argue that this implementation can fail based on the composition of external systems. For instance, distributed denial of service attack prevention relies upon this deterrent method. Yet, DDoS attacks still occur because the sheer value of hamstringing a system can be astronomically high in both corporate and tradition warfare. More research needs to be done regarding asic protected algorithms.
 * **Updates**  
 The final component of homeostasis is adaptability.  
 **Small updates** can be rolled out in "soft-forks" which are updated versions that are still compatible with the older version, but what happens when a fundamental component of the system need to be revised?  
@@ -48,7 +48,6 @@ a decentralized database infrastructure, that removes the need for trust.
 * [Transactions](https://github.com/JohnGoocher/debased/wiki/Transactions)
 * [Elliptic Curve Signatures](https://github.com/JohnGoocher/debased/wiki/Elliptic-Curve-Signatures)
 ### Special Sauce
-* [Collateral](https://github.com/JohnGoocher/debased/wiki/Collateral)
 * [Confidence](https://github.com/JohnGoocher/debased/wiki/Confidence)
 * [Double Spending](https://github.com/JohnGoocher/debased/wiki/Double-Spending)
 ### Problems
